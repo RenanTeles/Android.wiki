@@ -1,3 +1,4 @@
+### Abrindo uma nova janela no Android (Iniciando um segundo Activity) 
 Para fazer uma ação de um botão em Android devemos usar on-click event do Android. 
 Abra o `fragment_main.xml` (Arquivo Layout) e adicione o `android:onClick` nos atributos do botão:
 
@@ -30,3 +31,12 @@ Deve-se importar a classe Intent:
 ````java
 import android.content.Intent;
 ````
+Para iniciar uma Activity, chame o método `startActivity()` e passe o Intent criado como parâmetro. O sistema recebe a chamada e inicia uma instância de Activity específica para aquele Intent. O código final ficará assim:
+
+````java
+public void nomeDaClasseDoBotao(View view) {
+        Intent intent = new Intent(this, NovaJanela.class);
+        startActivity(intent);
+}
+````
+Agora você precisa apenas criar uma nova Activity com o nome NovaJanela para funcionar.
