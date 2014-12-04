@@ -12,3 +12,13 @@ Intent intent = new Intent(this,ClasseTela2.class);
 intent.putExtra("NomeMensagem", "Minha Mensagem"); 
 startActivity(intent);
 ```
+
+#### Abrir o browser
+```java
+// Endereço que será aberto
+Uri uri = Uri.parse(http://www.programarandroid.com.br);
+// Criar a Intent para aquele endereço
+Intent intent = new Intent(Intent.ACTION_VIEW, uri);
+// Enviar a Intent para o sistema operacional tratar
+startActivity(intent);
+````
