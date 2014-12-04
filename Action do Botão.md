@@ -3,7 +3,6 @@ Abra o _fragment_main.xml_ (Arquivo Layout) e adicione o _android:onClick_ nos a
 
 `
 <Button
-
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:text="@string/button_send"
