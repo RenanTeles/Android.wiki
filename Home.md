@@ -2,4 +2,4 @@ Welcome to the Renan's Android Wiki! I hope you enjoy it, as much as I do! Anyth
 
 
 ### Botões
-[Action do Botão](https://github.com/RenanTeles/Android/wiki/Action-do-Bot%C3%A3o)
+* [Action do Botão](https://github.com/RenanTeles/Android/wiki/Action-do-Bot%C3%A3o)
