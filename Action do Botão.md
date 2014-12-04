@@ -22,7 +22,7 @@ Deve-se importar a subclasse View:
 ````java
 import android.view.View;
 ````
-Dentro do método `nomeDoMetodoDoBotao()` crie um [Intent](https://github.com/RenanTeles/Android/wiki\Intent) para chamar um novo Activity. Chamaremos este activity de NovaJanela:
+Dentro do método `nomeDoMetodoDoBotao()` crie um [Intent](https://github.com/RenanTeles/Android/wiki/Intent) para chamar um novo Activity. Chamaremos este activity de NovaJanela:
 
 `Intent intent = new Intent(this, NovaJanela.class);`
 
