@@ -7,7 +7,7 @@ Resumindo: podemos criar a Intent e disparar. O sistema tomará as devidas provi
 ### Exemplos
 
 #### Chamar uma tela da aplicação
-```javascript
+```java
 Intent intent = new Intent(this,ClasseTela2.class); 
 intent.putExtra("NomeMensagem", "Minha Mensagem"); 
 startActivity(intent);
