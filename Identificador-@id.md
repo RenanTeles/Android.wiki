@@ -1,7 +1,7 @@
 Ao criar um componente, usamos `@+id/nome` para identificá-lo.
 
 Por exemplo:
-````
+````java
 <TextView 
             android:id="@+id/tv_fornecedor"
             android:layout_width="match_parent"
