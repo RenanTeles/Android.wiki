@@ -4,6 +4,7 @@ Welcome to the Renan's Android Wiki! I hope you enjoy it, as much as I do! Anyth
 
 ### Barra de Ações
 * [Action Bar](https://github.com/RenanTeles/Android/wiki/Action-Bar-(Barra-de-A%C3%A7%C3%B5es))
+* [Estilizando a Action Bar](https://github.com/RenanTeles/Android/wiki/Estilizando-a-Action-Bar)
 
 ### Botões
 * [Action do Botão](https://github.com/RenanTeles/Android/wiki/Action-do-Bot%C3%A3o)
