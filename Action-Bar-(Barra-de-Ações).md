@@ -4,7 +4,7 @@ A Action Bar é um widget para atividades que substitui a barra de títulos trad
 Todos os Actions Buttons e outros items disponíveis no Action Overflow são definidos no XML Menu Resource ( .: res/menu). Para adicionar um Action na Action Bar, crie um novo arquivo XML no seu projeto, no diretório res/menu/. 
 Adicione um elemento <item> pra cada item que você deseja incluir no Action Bar. Por exemplo:
 
-`res/menu/main_activity_actions.xm`
+`res/menu/main_activity_actions.xml`
 ````java
 <menu xmlns:android="http://schemas.android.com/apk/res/android" >
     <!-- Search, should appear as action button -->
