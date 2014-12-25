@@ -11,6 +11,7 @@ Welcome to the Renan's Android Wiki! I hope you enjoy it, as much as I do! Anyth
 
 ### Dicas para Design de Aplicativo
 * [Dicas de Design](https://github.com/RenanTeles/Android/wiki/Design)
+
 ### Teoria Android
 * [Intent (Intenção)](https://github.com/RenanTeles/Android/wiki/Intent)
 * [Identificador @id](https://github.com/RenanTeles/Android/wiki/Identificador-@id)
