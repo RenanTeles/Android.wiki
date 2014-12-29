@@ -2,4 +2,4 @@ O Toast fornece um feedback simples e rápido ao usuário em uma pequena janela.
 
 Este recurso não tem interação com o usuário, serve somente para dar informações rápidas. Para uma interação há recursos como Alertas e Notificação.
 
-![**Figura 1:** Exemplo básico de Toast](http://videos.web-03.net/artigos/Guilherme_Biff_Zarelli/Android_Toast/Android_Toast1.jpg)
+![Figura 1: Exemplo básico de Toast](http://videos.web-03.net/artigos/Guilherme_Biff_Zarelli/Android_Toast/Android_Toast1.jpg)
