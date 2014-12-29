@@ -15,4 +15,5 @@ Welcome to the Renan's Android Wiki! I hope you enjoy it, as much as I do! Anyth
 ### Teoria Android
 * [Intent (Intenção)](https://github.com/RenanTeles/Android/wiki/Intent)
 * [Identificador @id](https://github.com/RenanTeles/Android/wiki/Identificador-@id)
+* [Toast](https://github.com/RenanTeles/Android/wiki/Toast)
 * [Mudar o idioma do programa](https://github.com/RenanTeles/Android/wiki/Colocando-o-Aplicativo-em-Outros-IDIOMAS)
