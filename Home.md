@@ -2,7 +2,10 @@ Welcome to the Renan's Android Wiki! I hope you enjoy it, as much as I do! Anyth
 
 ### Iniciando no Android
 * [Splash](https://github.com/RenanTeles/Android/wiki/Splash)
-* [Menu Lateral](https://github.com/RenanTeles/Android/wiki/Menu-Lateral)
+
+### Menu Lateral
+* [Implementação](https://github.com/RenanTeles/Android/wiki/Menu-Lateral)
+
 
 ### Barra de Ações
 * [Action Bar](https://github.com/RenanTeles/Android/wiki/Action-Bar-(Barra-de-A%C3%A7%C3%B5es))
