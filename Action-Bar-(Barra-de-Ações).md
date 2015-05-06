@@ -8,7 +8,7 @@ Todos os Actions Buttons e outros items disponíveis no Action Overflow são def
 Adicione um elemento <item> pra cada item que você deseja incluir no Action Bar. Por exemplo:
 
 `res/menu/main_activity_actions.xml`
-````java
+````xml
 <menu xmlns:android="http://schemas.android.com/apk/res/android" >
     <!-- Search, should appear as action button -->
     <item android:id="@+id/action_search"
