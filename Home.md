@@ -5,6 +5,7 @@ Welcome to the Renan's Android Wiki! I hope you enjoy it, as much as I do! Anyth
 
 ### Menu Lateral
 * [Implementação](https://github.com/RenanTeles/Android/wiki/Menu-Lateral)
+* [Seção de Settings ](https://github.com/RenanTeles/Android/wiki/Se%C3%A7%C3%A3o-de-Settings)
 
 
 ### Barra de Ações
